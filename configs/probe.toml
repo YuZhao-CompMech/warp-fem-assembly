@@ -1,0 +1,13 @@
+# Independent short rollout for the AD smoke test
+[beam]
+length = 0.10
+height = 0.02
+density = 1000.0
+young = 1.0e6
+poisson = 0.30
+speed = 0.5
+nx = 10
+ny = 2
+dt = 5.0e-5
+steps = 64
+sample_every = 8

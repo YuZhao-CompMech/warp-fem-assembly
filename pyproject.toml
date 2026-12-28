@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools==84.2.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "warp-fem-assembly"
+version = "0.1.0"
+description = "Profiling and speeding up finite element assembly on a GPU with NVIDIA Warp"
+readme = "README.md"
+requires-python = ">=3.12,<3.15"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+dependencies = ["warp-lang==1.20.1", "numpy==2.5.5"]
+
+[project.optional-dependencies]
+plot = ["matplotlib==3.10.7"]
+
+[project.scripts]
+diffphys = "diffphys.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
